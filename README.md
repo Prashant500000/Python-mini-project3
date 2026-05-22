@@ -1,4 +1,4 @@
- Few  operations (features + steps).
+ Few  operations 
 
  1. User Name Input
 The program asks for the user’s name:
@@ -69,4 +69,4 @@ If user types "bye", chatbot stops:
 if "bye" in userInput.lower():
     break
 
-✔ This is the termination condition.
+This is the termination condition.
